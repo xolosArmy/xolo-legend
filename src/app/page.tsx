@@ -40,6 +40,13 @@ export default async function MarketplacePage() {
         </div>
       </section>
 
+      <section className="rounded-3xl border border-jade/30 bg-obsidian-900/60 p-6 md:p-8">
+        <p className="text-xs uppercase tracking-[0.4em] text-jade">Cultura y memoria</p>
+        <h2 className="mt-3 text-2xl font-semibold text-white">El último viaje</h2>
+        <p className="mt-3 max-w-2xl text-sm text-white/70">Una reflexión sobre el vínculo ancestral entre el xoloitzcuintle y el ser humano, reinterpretado sin sacrificio animal.</p>
+        <a href="/el-ultimo-viaje" className="mt-4 inline-block text-sm text-jade underline">Leer la reflexión</a>
+      </section>
+
       <RmzOnChainSection />
 
       <MarketplaceClient listings={typedListings} />
